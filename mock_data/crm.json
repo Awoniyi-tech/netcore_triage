@@ -1,0 +1,46 @@
+[
+  {
+    "account_id": "NC-1042",
+    "company_name": "GTBank",
+    "company_aliases": ["GT Bank", "Guaranty Trust Bank", "GTB"],
+    "tier": "VIP",
+    "sla_minutes": 15,
+    "router_model": "Cisco ISR 4451",
+    "router_id": "RTR-GTB-001",
+    "contact_email": "networkops@gtbank-corp.example.com",
+    "service": "Dedicated Fiber + Managed Router"
+  },
+  {
+    "account_id": "NC-2210",
+    "company_name": "Lifecare Hospitals",
+    "company_aliases": ["Lifecare", "Lifecare Hospital"],
+    "tier": "VIP",
+    "sla_minutes": 15,
+    "router_model": "MikroTik CCR2004",
+    "router_id": "RTR-LFC-014",
+    "contact_email": "it@lifecare-hospitals.example.com",
+    "service": "Dedicated Fiber + Cloud Backup"
+  },
+  {
+    "account_id": "NC-3305",
+    "company_name": "Zenith Traders Ltd",
+    "company_aliases": ["Zenith Traders", "Zenith"],
+    "tier": "Standard",
+    "sla_minutes": 120,
+    "router_model": "TP-Link ER7206",
+    "router_id": "RTR-ZEN-007",
+    "contact_email": "admin@zenithtraders.example.com",
+    "service": "Business Broadband"
+  },
+  {
+    "account_id": "NC-4118",
+    "company_name": "Horizon Tech Hub",
+    "company_aliases": ["Horizon", "Horizon Hub"],
+    "tier": "Standard",
+    "sla_minutes": 120,
+    "router_model": "Cisco ISR 4451",
+    "router_id": "RTR-HZN-022",
+    "contact_email": "support@horizontechhub.example.com",
+    "service": "Business Broadband + Cloud Hosting"
+  }
+]
